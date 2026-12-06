@@ -8,25 +8,25 @@ an invite from a member, and a test device authorised by the maintainer.
 
 ## Latest
 
-- Version 0.1.1 (`versionCode` 2)
+- Version 0.1.2 (`versionCode` 3)
 - APK: see the Releases page
 - User guide: attached to the same release
 
 Verify a download:
 
 ```bash
-sha256sum kith-v0.1.1.apk
-# 7a4e5102adad17b9978a4641d2942f6111429f8c256807a438c23fc5d412c0e6
+sha256sum kith-v0.1.2.apk
+# 53b3dd71b0a16740f0d1074edd1bc9d14e22503d7ba009720422e109d2c8c533
 ```
 
 `version.json` on `main` is the update manifest:
 
 ```json
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.1/kith-v0.1.1.apk",
-  "sha256": "7a4e5102adad17b9978a4641d2942f6111429f8c256807a438c23fc5d412c0e6"
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.2/kith-v0.1.2.apk",
+  "sha256": "53b3dd71b0a16740f0d1074edd1bc9d14e22503d7ba009720422e109d2c8c533"
 }
 ```
 
