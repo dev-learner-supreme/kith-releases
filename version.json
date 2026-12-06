@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.4/kith-v0.1.4.apk",
-  "sha256": "94e3b00cc53eeab0496bd61175a6cbed7d0b3f43810a2f20886424599f6f8b28",
-  "releaseNotes": "New Warm Linen script app icon and optional Polaroids icon selector in Settings.",
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.5/kith-v0.1.5.apk",
+  "sha256": "84a808369aef0dccd2d0790c6d32aea51bd3d859491a8f395d4b5ae96c02d3b9",
+  "releaseNotes": "Matching icon on invite check, accurate capture status, tap-to-focus, and updater Gson fix.",
   "mandatory": false
 }
