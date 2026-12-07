@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
-  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.7/kith-v0.1.7.apk",
-  "sha256": "d9f07d1353af1ba6c6905795e9a9c48ef33d0e21359617b0e342376a51fb2815",
-  "releaseNotes": "Security and reliability update: invites now expire after 7 days, crash reports need an allowlisted account, snaps and groups have capped recipients, and new snaps show a local notification. Includes the recent caption, reaction, gallery and Memories fixes.",
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.8/kith-v0.1.8.apk",
+  "sha256": "79bf73e879b346ec38825a0d384549e228155deafa00d652f12a6a84609eed2c",
+  "releaseNotes": "Bug-fix update: auth screen no longer overlaps, caption editor controls moved below the photo, hue and exposure gradient sliders, readable Memory viewer header, Inbox clears opened snaps, accurate Dual labels, and no PiP toggle in 3s video.",
   "mandatory": false
 }
