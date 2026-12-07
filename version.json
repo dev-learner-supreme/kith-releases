@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
-  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.11/kith-v0.1.11.apk",
-  "sha256": "aa478a79ee92d1d64a1b46ed40bb7d46c7d1469499a1ab2a7ff6d43e214cd766",
-  "releaseNotes": "Inbox and notification hotfix: notification taps open a populated Inbox, read receipts are written before the snap leaves, read snaps no longer alert again, and the Inbox has a Clear action.",
+  "versionCode": 13,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.2.0/kith-v0.2.0.apk",
+  "sha256": "6c6ccb90a67b914a1cc58a2f4bc47f8cd113f2c89aef6cf549112138f7c876e6",
+  "releaseNotes": "Reactions, offline outbox, quiet hours, seen receipts, group invites with QR, memory export, and a hardened friend boundary that revokes a removed friend's keys. Fixes: memory export writes a valid zip and removing a friend now asks first.",
   "mandatory": false
 }
