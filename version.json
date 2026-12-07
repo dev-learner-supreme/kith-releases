@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.6/kith-v0.1.6.apk",
-  "sha256": "6b059900ba1e45e87988864d50a0e8f43db0d1b32b819ca153521e7a38df95ed",
-  "releaseNotes": "Fix invite auto-connect, adding friends by code, request accept/decline, and inline Friends feedback.",
+  "versionCode": 8,
+  "versionName": "0.1.7",
+  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.7/kith-v0.1.7.apk",
+  "sha256": "d9f07d1353af1ba6c6905795e9a9c48ef33d0e21359617b0e342376a51fb2815",
+  "releaseNotes": "Security and reliability update: invites now expire after 7 days, crash reports need an allowlisted account, snaps and groups have capped recipients, and new snaps show a local notification. Includes the recent caption, reaction, gallery and Memories fixes.",
   "mandatory": false
 }
