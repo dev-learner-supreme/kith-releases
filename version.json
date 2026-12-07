@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.9",
-  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.9/kith-v0.1.9.apk",
-  "sha256": "203842bd727524d5efdf3e18484d8bd456abb3cec8e607a25d76465620f62f01",
-  "releaseNotes": "Hotfix for 0.1.8: restores the 3s Video record button, gallery picker and front/back camera flip. PiP stays hidden in video mode and remains available in Photo mode.",
+  "versionCode": 11,
+  "versionName": "0.1.10",
+  "apkUrl": "https://github.com/dev-learner-supreme/kith-releases/releases/download/v0.1.10/kith-v0.1.10.apk",
+  "sha256": "e42cd2ec9d212000b8773c7c797b12d043409ce023f7984f455c822b7d7ad7a1",
+  "releaseNotes": "Hotfix: the auth screen no longer flashes the Continue with Google card after the allowlist check; it stays on the loading state until the camera opens. Includes the 0.1.9 video control fix.",
   "mandatory": false
 }
